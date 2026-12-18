@@ -104,13 +104,12 @@ I enjoy combining software engineering principles with intelligent, data-driven 
 
 ## 🚀 Selected Projects
 
-| Project | Description & technologies | Status |
-|---------|-----------------------------|--------|
-| 🔐 **[SoundShield](https://github.com/shubhamkarne11/chatappvoice)** | Final-year voice privacy masking and secure messaging system exploring audio processing and privacy features. **Python · React Native · Firebase** | Team repository |
-| 🤖 **[IntelliHire](https://github.com/Matrixxx17/GIT_2026)** | Intelligent candidate assessment and recruitment platform with interview management workflows. **React · Node.js · MongoDB** | Team repository |
-| 🌾 **[ShetSarathi](https://github.com/Sharvarik2224/ShetSarathi-project)** | Agricultural marketplace and farmer assistance platform with crop recommendation and price forecasting. **Python · Django · Node.js · ML** | Team repository · Recovery planned |
-| 🧩 **Pointer Analysis in C** | Static program analysis and compiler concepts. **C · Flex · YACC** | Upload planned |
-| ☕ **Cafe Management System** | Java backend application using Spring Boot and MySQL. **Java · Spring Boot · MySQL** | Work in progress · Private |
+| Project | Description & technologies |
+|---------|-----------------------------|
+| 🔐 **[SoundShield](https://github.com/shubhamkarne11/chatappvoice)** | Final-year voice privacy masking and secure messaging system exploring audio processing and privacy features. **Python · React Native · Firebase** |
+| 🤖 **[IntelliHire](https://github.com/Matrixxx17/GIT_2026)** | Intelligent candidate assessment and recruitment platform with interview management workflows. **React · Node.js · MongoDB** |
+| 🌾 **[ShetSarathi](https://github.com/Sharvarik2224/ShetSarathi-project)** | Agricultural marketplace and farmer assistance platform with crop recommendation and price forecasting. **Python · Django · Node.js · ML** |
+| ☕ **Cafe Management System** | Java backend application using Spring Boot and MySQL. **Java · Spring Boot · MySQL** |
 
 *Collaborative projects link to their original team repositories. Descriptions represent team-level functionality; my individual contributions will be documented as the portfolio is expanded.*
 
